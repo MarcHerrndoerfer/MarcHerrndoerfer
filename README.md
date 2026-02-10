@@ -6,7 +6,7 @@ Backend-orientierter Softwareentwickler mit Fokus auf Java, Python und Webanwend
 ## Über mich
 Nach mehreren Jahren im Handwerk habe ich mich bewusst für den Wechsel in die Softwareentwicklung entschieden.  
 Ich arbeite strukturiert, zuverlässig und lösungsorientiert an Backend- und Webprojekten.  
-Besonders wichtig sind mir saubere Architektur, verständlicher Code und nachhaltige Lösungen.
+
 
 ## Technischer Schwerpunkt
 - Objektorientierte Softwareentwicklung
